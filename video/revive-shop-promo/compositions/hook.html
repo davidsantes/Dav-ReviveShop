@@ -1,0 +1,28 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #f5f8f7; }
+    #hook-frame {
+      position: absolute; left: 70px; top: 352px; width: 940px; height: 1216px;
+      overflow: hidden; border-radius: 44px; background: #fbfcfb;
+      border: 2px solid #ffffff; box-shadow: 0 24px 70px #173a481e;
+    }
+    #hook-shot { position: absolute; left: 0; top: 0; width: 103%; height: auto; object-fit: cover; object-position: left top; }
+    #hook-wipe { position: absolute; inset: 0; background: #087f80; }
+  </style>
+  <div id="root" data-composition-id="hook" data-width="1080" data-height="1920">
+    <div id="hook-main" class="clip" data-start="0" data-duration="3.5" data-track-index="0">
+      <div id="hook-frame">
+      <img id="hook-shot" data-layout-allow-overflow src="assets/ui/home.png" alt="Portada real de Revive shop en móvil" />
+      </div>
+      <div id="hook-wipe" aria-hidden="true"></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#hook-frame", { scale: 1.035, y: 34 }, { scale: 1, y: 0, duration: 3.05, ease: "power2.out" }, 0);
+    tl.fromTo("#hook-wipe", { xPercent: -100 }, { xPercent: 0, duration: 0.18, ease: "power2.in" }, 3.27);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["hook"] = tl;
+    tl.seek(0);
+  </script>
+</template>

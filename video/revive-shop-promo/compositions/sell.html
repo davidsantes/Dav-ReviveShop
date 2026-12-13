@@ -1,0 +1,44 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #f5f8f7; }
+    #sell-steps-frame {
+      position: absolute; left: 110px; top: 220px; width: 860px; height: 1480px;
+      overflow: hidden; border-radius: 44px; background: #eaf3f0;
+      border: 2px solid #ffffff; box-shadow: 0 24px 70px #173a481e;
+    }
+    #sell-steps-shot {
+      position: absolute; left: 0; top: 0; width: 103%; height: auto;
+      object-fit: cover; object-position: left top;
+    }
+    #sell-auth-frame {
+      position: absolute; left: 110px; top: 30px; width: 860px; height: 1860px;
+      overflow: hidden; border-radius: 44px; background: #fbfcfb;
+      border: 2px solid #ffffff; box-shadow: 0 24px 70px #173a481e;
+    }
+    #sell-auth-shot { position: absolute; inset: 0 auto auto 0; width: 104%; height: 104%; object-fit: cover; object-position: left top; }
+    #sell-handoff { position: absolute; inset: 0; background: #f5f8f7; transform-origin: bottom center; }
+  </style>
+  <div id="root" data-composition-id="sell" data-width="1080" data-height="1920">
+    <div id="sell-steps-clip" class="clip" data-start="0" data-duration="4.45" data-track-index="0">
+      <div id="sell-steps-frame">
+        <img id="sell-steps-shot" data-layout-allow-overflow src="assets/ui/sell-steps.png" alt="Sección real de publicación: haz una foto, revisa la ficha y elige tu precio" />
+      </div>
+    </div>
+    <div id="sell-auth-clip" class="clip" data-start="4.45" data-duration="1.55" data-track-index="1">
+      <div id="sell-auth-frame">
+        <img id="sell-auth-shot" data-layout-allow-overflow src="assets/ui/sell-auth-gate.png" alt="Al pulsar Vender una prenda, la web pide entrar en la comunidad" />
+      </div>
+    </div>
+    <div id="sell-handoff" aria-hidden="true"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#sell-steps-frame", { y: 42, scale: 1.02 }, { y: 0, scale: 1, duration: 0.45, ease: "power3.out" }, 0);
+    tl.to("#sell-steps-shot", { y: -250, duration: 2.8, ease: "none" }, 1.0);
+    tl.fromTo("#sell-auth-frame", { scale: 0.96, y: 42 }, { scale: 1, y: 0, duration: 0.3, ease: "power2.out" }, 4.45);
+    tl.fromTo("#sell-handoff", { scaleY: 0 }, { scaleY: 1, duration: 0.2, ease: "power2.in" }, 5.34);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["sell"] = tl;
+    tl.seek(0);
+  </script>
+</template>

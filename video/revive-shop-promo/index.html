@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait" data-fps="30">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <meta name="color-scheme" content="light" />
+    <title>Revive shop — otra historia</title>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root {
+        --paper: #f5f8f7;
+        --white: #fbfcfb;
+        --ink: #172b3b;
+        --navy: #132e42;
+        --muted: #73818b;
+        --teal: #087f80;
+        --teal-dark: #066b6e;
+        --aqua: #dff1ed;
+        --orange: #f17a4b;
+        font-family: Inter, sans-serif;
+        color: var(--ink);
+      }
+      * { box-sizing: border-box; }
+      html, body {
+        margin: 0;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: var(--paper);
+      }
+      #root {
+        position: relative;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: var(--paper);
+      }
+      .scene-host {
+        position: absolute;
+        inset: 0;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+      }
+    </style>
+  </head>
+  <body>
+    <main
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="25"
+      data-width="1080"
+      data-height="1920"
+    >
+      <div id="hook" class="clip scene-host" data-composition-id="hook" data-composition-src="compositions/hook.html" data-start="0" data-duration="3.5" data-track-index="0" data-track-kind="graphics" data-beat="hook"></div>
+      <div id="catalog" class="clip scene-host" data-composition-id="catalog" data-composition-src="compositions/catalog.html" data-start="3.5" data-duration="5.5" data-track-index="0" data-track-kind="graphics" data-beat="explore"></div>
+      <div id="detail" class="clip scene-host" data-composition-id="detail" data-composition-src="compositions/detail.html" data-start="9" data-duration="4" data-track-index="0" data-track-kind="graphics" data-beat="choose"></div>
+      <div id="sell" class="clip scene-host" data-composition-id="sell" data-composition-src="compositions/sell.html" data-start="13" data-duration="6" data-track-index="0" data-track-kind="graphics" data-beat="publish"></div>
+      <div id="outro" class="clip scene-host" data-composition-id="outro" data-composition-src="compositions/outro.html" data-start="19" data-duration="6" data-track-index="0" data-track-kind="graphics" data-beat="cta"></div>
+      <audio id="music" class="clip" src=".media/audio/bgm/bgm_001.mp3" data-start="0" data-duration="25" data-track-index="1" data-track-kind="audio" data-volume="0.24" data-fade-in="0.8" data-fade-out="1.5"></audio>
+    </main>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

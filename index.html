@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f2f7f7" />
+    <meta name="description" content="Compra y vende ropa y accesorios de segunda mano. Publica con una foto en Revive shop." />
+    <title>Revive shop — otra historia para tu armario</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="announcement"><span class="announcement-dot"></span> La moda sigue girando. Dale otra historia.</div>
+    <header class="site-header">
+      <a class="brand" href="#inicio" aria-label="Revive shop, inicio"><span class="brand-mark">r</span><span>revive<span class="brand-light">shop</span></span></a>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a class="nav-link active" href="#catalogo">Explorar</a>
+        <a class="nav-link" href="#como-funciona">Cómo funciona</a>
+        <a class="nav-link" href="#comunidad">Nuestra idea</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button favorites-nav" id="favoritesToggle" aria-label="Mostrar favoritos" title="Favoritos"><span class="heart-icon">♡</span><span class="favorites-count" id="favoritesCount">0</span></button>
+        <button class="button button-outline header-messages hidden" id="messagesButton">Mensajes</button>
+        <button class="button button-outline header-account" id="accountButton">Entrar</button>
+        <button class="button button-dark header-sell" data-open-sell><span class="camera-icon">▣</span> Vender una prenda</button>
+        <button class="mobile-menu" id="mobileMenu" aria-label="Abrir menú">☰</button>
+      </div>
+    </header>
+
+    <main id="inicio">
+      <section class="hero page-wrap">
+        <div class="hero-copy">
+          <div class="eyebrow"><span></span> SEGUNDA MANO, PRIMERA ELECCIÓN</div>
+          <h1>Tu armario tiene<br />otra <em>historia.</em></h1>
+          <p>Encuentra prendas con vida por delante. O haz una foto y deja que te ayudemos a poner la tuya en circulación.</p>
+          <div class="hero-ctas">
+            <a class="button button-teal" href="#catalogo">Explorar prendas <span>↗</span></a>
+            <button class="button button-quiet" data-open-sell><span class="camera-icon">▣</span> Publicar con una foto</button>
+          </div>
+          <div class="hero-proof"><div class="avatar-stack"><span>LM</span><span>AG</span><span>SR</span></div><span>Una comunidad que alarga la vida de la ropa</span></div>
+        </div>
+        <div class="hero-art">
+          <img class="hero-image" src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=85" alt="Dos amigas exploran prendas de moda juntas" />
+          <div class="hero-image-shade"></div>
+          <div class="floating-tag tag-top"><span class="sparkle">✳</span> Menos nuevo. Más tú.</div>
+          <div class="estimate-card">
+            <div class="estimate-top"><span class="estimate-icon">€</span><span>UN PRECIO CON CONTEXTO</span></div>
+            <div class="estimate-number">3 <small>o más</small></div>
+            <div class="estimate-caption">Anuncios comparables para mostrar un rango orientativo</div>
+            <div class="estimate-bars"><i></i><i></i><i></i><i></i><i></i><b></b></div>
+          </div>
+          <div class="floating-note"><span>↗</span> Sube una foto.<br />Nosotros arrancamos la ficha.</div>
+        </div>
+        <div class="hero-bottomline"><span>ROPA Y ACCESORIOS DE SEGUNDA MANO</span><span class="hero-scroll">DESLIZA PARA EXPLORAR ↓</span></div>
+      </section>
+
+      <section class="search-section page-wrap" aria-label="Buscar artículos">
+        <div class="search-intro"><span class="section-kicker">EL PRÓXIMO FAVORITO ESTÁ AQUÍ</span><h2>¿Qué te apetece encontrar?</h2></div>
+        <form class="search-bar" id="searchForm">
+          <label class="search-input-wrap"><span class="search-icon">⌕</span><input id="searchInput" type="search" placeholder="Prueba “chaqueta vaquera” o “bolso negro”" autocomplete="off" /></label>
+          <label class="search-category"><span class="sr-only">Categoría</span><select id="categoryFilter"><option value="Todos">Todas las categorías</option></select></label>
+          <button class="button button-dark search-submit" type="submit">Buscar <span>→</span></button>
+        </form>
+        <div class="quick-categories" id="quickCategories" aria-label="Categorías rápidas"></div>
+      </section>
+
+      <section class="catalog-section page-wrap" id="catalogo">
+        <div class="catalog-heading">
+          <div><span class="section-kicker">SEGUNDA MANO, SIN COMPLICACIONES</span><h2>Encuentra algo <em>único.</em></h2></div>
+          <div class="catalog-controls"><span id="resultCount" class="result-count"></span><label class="sort-wrap"><span>Hasta:</span><select id="priceFilter"><option value="all">Cualquier precio</option><option value="20">20 €</option><option value="40">40 €</option><option value="60">60 €</option></select></label><label class="sort-wrap"><span>Ordenar:</span><select id="sortSelect"><option value="recent">Novedades</option><option value="price-asc">Precio: menor a mayor</option><option value="price-desc">Precio: mayor a menor</option></select></label></div>
+        </div>
+        <div class="active-filters" id="activeFilters"></div>
+        <div class="product-grid" id="productGrid" aria-live="polite"></div>
+        <div class="empty-state hidden" id="emptyState"><span>⌕</span><h3>No encontramos esa prenda</h3><p>Prueba otra búsqueda o cambia los filtros.</p><button class="button button-outline" id="clearFilters">Ver todo el catálogo</button></div>
+        <div class="catalog-more"><span>PEQUEÑOS TESOROS, GRANDES SEGUNDAS VIDAS</span><button class="button button-outline" id="showMore">Ver más prendas <span>↓</span></button></div>
+      </section>
+
+      <section class="how-section" id="como-funciona">
+        <div class="page-wrap how-layout">
+          <div class="how-copy"><span class="section-kicker">VENDER PUEDE SER ASÍ DE FÁCIL</span><h2>De la foto<br />al <em>“ya es tuyo”.</em></h2><p>Menos campos que rellenar, más tiempo para lo que te gusta. Tú revisas cada detalle antes de que tu prenda salga al mundo.</p><button class="button button-teal" data-open-sell>Probar publicación con foto <span>↗</span></button></div>
+          <div class="steps-list">
+            <article class="step"><span class="step-number">01</span><div class="step-icon step-camera">▣</div><div><h3>Haz una foto</h3><p>Una imagen clara y la prenda se convierte en el inicio de tu anuncio.</p></div><span class="step-arrow">↗</span></article>
+            <article class="step"><span class="step-number">02</span><div class="step-icon step-edit">✳</div><div><h3>Revisa la ficha</h3><p>Completa título, categoría y estado. Corrige cualquier sugerencia.</p></div><span class="step-arrow">↗</span></article>
+            <article class="step"><span class="step-number">03</span><div class="step-icon step-price">€</div><div><h3>Elige tu precio</h3><p>Consulta una orientación y decide tú el precio final.</p></div><span class="step-arrow">↗</span></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="community-section page-wrap" id="comunidad">
+        <div class="community-photo"><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1100&q=85" alt="Interior luminoso de una tienda de moda" loading="lazy" /><span class="photo-stamp">VESTIR<br />CON<br />INTENCIÓN</span></div>
+        <div class="community-copy"><span class="section-kicker">UN ARMARIO MÁS CIRCULAR</span><h2>La mejor prenda<br />es la que <em>se vuelve<br />a poner.</em></h2><p>Revive shop conecta prendas que ya existen con personas que las van a disfrutar. Compra y vende a tu ritmo, habla directamente con la otra persona y acuerda por chat el pago y la entrega.</p><a class="text-link" href="#catalogo">Descubre el catálogo <span>↗</span></a><div class="community-stats"><div><b>01</b><span>foto para empezar</span></div><div><b>100%</b><span>tú decides el precio</span></div><div><b>0</b><span>prendas iguales a ti</span></div></div></div>
+      </section>
+    </main>
+
+    <footer class="site-footer"><div class="footer-main page-wrap"><a class="brand brand-footer" href="#inicio"><span class="brand-mark">r</span><span>revive<span class="brand-light">shop</span></span></a><p>Otra historia empieza<br />en tu armario.</p><div class="footer-links"><a href="#catalogo">Explorar</a><a href="#como-funciona">Cómo funciona</a><a href="#comunidad">Nuestra idea</a></div><button class="button button-light" data-open-sell>Publicar una prenda ↗</button></div><div class="footer-bottom page-wrap"><span>© 2026 Revive shop · Hecho para dar otra vida</span><span>España · Español · € EUR</span></div></footer>
+
+    <dialog class="app-dialog" id="sellDialog" aria-labelledby="sellTitle">
+      <div class="dialog-head"><div><span class="section-kicker">PUBLICAR EN REVIVE SHOP</span><h2 id="sellTitle">Tu prenda, <em>en marcha.</em></h2></div><button class="close-dialog" data-close-dialog aria-label="Cerrar">×</button></div>
+      <div class="sell-progress"><span class="progress-fill" id="sellProgress"></span></div>
+      <div class="sell-step" id="sellStepPhoto">
+        <p class="dialog-lead">Empieza con una foto. Te ayudaremos a preparar el anuncio y luego podrás revisar y cambiarlo todo.</p>
+        <label class="photo-drop" for="photoInput"><span class="upload-symbol">＋</span><strong>Elige una foto o usa la cámara</strong><small>JPG, PNG o WebP · hasta 10 MB</small><span class="button button-teal">Seleccionar foto</span></label>
+        <input id="photoInput" class="sr-only" type="file" accept="image/jpeg,image/png,image/webp" capture="environment" />
+        <p class="demo-note"><span>✳</span> Si el reconocimiento está configurado, la foto sugerirá una ficha que puedes corregir. También puedes completar los datos a mano.</p>
+      </div>
+      <div class="sell-step hidden" id="sellStepEdit">
+        <div class="upload-preview-row"><img id="uploadPreview" alt="Vista previa de tu artículo" /><div><span class="suggestion-chip">✳ SUGERENCIA PARA REVISAR</span><p id="analysisNotice"></p><button class="text-link small-link" id="replacePhoto">Cambiar foto</button></div></div>
+        <form id="listingForm" class="listing-form">
+          <label>Título<input name="title" id="listingTitle" required maxlength="72" /></label>
+          <label>Marca (si la reconoces)<input name="brand" id="listingBrand" maxlength="80" placeholder="Sin marca / por confirmar" /></label>
+          <div class="form-row"><label>Categoría<select name="category" id="listingCategory" required></select></label><label>Estado<select name="condition"><option>Muy buen estado</option><option>Buen estado</option><option>Como nuevo</option><option>Estado aceptable</option></select></label></div>
+          <label>Talla<select name="size" id="listingSize"><option>XS</option><option>S</option><option selected>M</option><option>L</option><option>XL</option><option>34</option><option>36</option><option>38</option><option>40</option><option>42</option><option>44</option><option>Única</option></select></label>
+          <label>Descripción<textarea name="description" id="listingDescription" rows="3" maxlength="400"></textarea></label>
+          <label>Tu precio (€)<input name="price" id="listingPrice" type="number" min="1" step="1" required /></label>
+          <div class="price-hint" id="priceHint"></div>
+          <button class="button button-teal full-width" type="submit">Publicar en el catálogo <span>↗</span></button>
+          <p class="form-footnote">El anuncio se guarda en Revive shop y otras personas podrán escribirte por chat.</p>
+        </form>
+      </div>
+      <div class="sell-step hidden" id="sellStepDone"><div class="success-mark">✓</div><h3>¡Ya está en el catálogo!</h3><p id="publishConfirmation"></p><button class="button button-teal full-width" data-close-dialog>Volver a explorar</button></div>
+    </dialog>
+
+    <dialog class="app-dialog product-dialog" id="productDialog" aria-label="Detalle del producto"><button class="close-dialog product-close" data-close-dialog aria-label="Cerrar">×</button><div id="productDetail"></div></dialog>
+    <dialog class="app-dialog chat-dialog" id="chatDialog" aria-labelledby="chatTitle"><div class="dialog-head"><div><span class="section-kicker">CONTACTO DIRECTO</span><h2 id="chatTitle">Habla con el vendedor.</h2></div><button class="close-dialog" data-close-dialog aria-label="Cerrar">×</button></div><div class="chat-product" id="chatProduct"></div><div class="chat-thread" id="chatThread"></div><form id="chatForm" class="chat-form"><input id="chatInput" aria-label="Escribe un mensaje" placeholder="Escribe un mensaje…" required maxlength="2000" /><button class="button button-teal" type="submit" aria-label="Enviar mensaje">Enviar ↗</button></form><p class="form-footnote">Acordad por chat el pago y la entrega. Revive shop no los gestiona.</p></dialog>
+    <dialog class="app-dialog" id="authDialog" aria-labelledby="authTitle"><div class="dialog-head"><div><span class="section-kicker">TU CUENTA REVIVE SHOP</span><h2 id="authTitle">Entra en la comunidad.</h2></div><button class="close-dialog" data-close-dialog aria-label="Cerrar">×</button></div><div class="auth-switch"><button type="button" class="auth-mode active" data-auth-mode="login">Iniciar sesión</button><button type="button" class="auth-mode" data-auth-mode="register">Crear cuenta</button></div><form id="authForm" class="listing-form"><label class="register-only hidden">Nombre público<input name="displayName" maxlength="80" autocomplete="name" /></label><label class="register-only hidden">Nombre de usuario<input name="username" minlength="3" maxlength="40" autocomplete="username" /></label><label class="register-only hidden">Ciudad<input name="city" maxlength="80" autocomplete="address-level2" value="España" /></label><label>Correo electrónico<input name="email" type="email" required maxlength="320" autocomplete="email" /></label><label>Contraseña<input name="password" type="password" required minlength="10" autocomplete="current-password" /></label><p class="auth-error hidden" id="authError"></p><button class="button button-teal full-width" type="submit" id="authSubmit">Entrar</button><p class="form-footnote">Tus anuncios, favoritos y conversaciones se guardan en PostgreSQL.</p></form></dialog>
+    <dialog class="app-dialog" id="inboxDialog" aria-labelledby="inboxTitle"><div class="dialog-head"><div><span class="section-kicker">CONTACTO ENTRE PERSONAS</span><h2 id="inboxTitle">Tus conversaciones.</h2></div><button class="close-dialog" data-close-dialog aria-label="Cerrar">×</button></div><div class="inbox-list" id="inboxList"></div></dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

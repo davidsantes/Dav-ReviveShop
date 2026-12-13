@@ -1,4 +1,4 @@
-# STORYBOARD
+# 🎬 STORYBOARD
 
 **Duración:** 25 s · **Formato:** 1080 × 1920 · **Frecuencia:** 30 fps · **Audio:** instrumental «Golden Storm» (Mixkit), recorte de 25 s con fundidos de entrada y salida.
 

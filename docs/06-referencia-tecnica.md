@@ -1,4 +1,4 @@
-# Referencia técnica — Revive shop
+# 🛠️ Referencia técnica — Revive shop
 
 Detalle de API, modelo de datos, autenticación y límites de implementación. La vista resumida está en [arquitectura](01-arquitectura.md); la operación local, en [operación](04-operacion.md).
 

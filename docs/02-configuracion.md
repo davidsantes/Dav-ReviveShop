@@ -1,4 +1,4 @@
-# Configuración y entorno
+# ⚙️ Configuración y entorno
 
 Guía de requisitos y variables comprobados en Compose y en el backend.
 

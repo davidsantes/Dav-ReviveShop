@@ -1,4 +1,4 @@
-# SPEC
+# 📋 SPEC
 
 **GOAL:** recordar que Revive shop permite explorar una prenda de segunda mano y ofrece tres pasos concretos para poner ropa en circulación.
 

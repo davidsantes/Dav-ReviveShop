@@ -1,4 +1,4 @@
-# Flujos principales
+# 🔄 Flujos principales
 
 Resumen de los flujos principales implementados. El alcance completo y los recorridos de usuario están en [producto funcional](07-producto-funcional.md).
 

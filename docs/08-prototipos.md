@@ -1,4 +1,4 @@
-# Prototipos visuales — Revive shop
+# 🎨 Prototipos visuales — Revive shop
 
 Referencias visuales, no pantallas ejecutables.
 

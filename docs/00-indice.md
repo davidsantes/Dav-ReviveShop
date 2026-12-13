@@ -1,4 +1,4 @@
-# Índice de documentación y recursos
+# 📚 Índice de documentación y recursos
 
 **Navegación:** [← README del proyecto](../README.md)
 

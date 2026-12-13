@@ -1,4 +1,4 @@
-# Producto y alcance funcional — Revive shop
+# 🛍️ Producto y alcance funcional — Revive shop
 
 Describe el comportamiento implementado, los recorridos de comprador y vendedor y los límites del MVP.
 

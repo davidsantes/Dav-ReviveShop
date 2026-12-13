@@ -1,4 +1,4 @@
-# Arquitectura actual
+# 🏗️ Arquitectura actual
 
 Resumen del sistema ejecutable y de sus dependencias de ubicación. Para endpoints, datos y controles, consulta la [referencia técnica](06-referencia-tecnica.md).
 

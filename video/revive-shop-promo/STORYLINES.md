@@ -1,4 +1,4 @@
-# STORYLINES
+# ✨ STORYLINES
 
 La línea elegida es la del storyboard aprobado: **una prenda concreta conecta la exploración con la idea de volver a poner ropa en circulación**. Mantiene la portada, el producto, los pasos reales de publicación y el cierre de marca.
 

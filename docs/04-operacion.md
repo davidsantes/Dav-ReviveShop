@@ -1,4 +1,4 @@
-# Operación
+# 🚀 Operación
 
 Procedimiento de ejecución local y descripción de persistencia. Los escenarios y resultados de pruebas están en el [plan E2E](05-pruebas-e2e.md).
 

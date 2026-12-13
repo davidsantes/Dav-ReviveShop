@@ -1,4 +1,4 @@
-# Plan de pruebas E2E — Revive shop
+# 🧪 Plan de pruebas E2E — Revive shop
 
 Plan reutilizable y registro de resultados. E2E significa «end to end».
 

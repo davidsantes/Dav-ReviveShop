@@ -1,4 +1,4 @@
-# Revive shop
+# 🛍️ Revive shop
 
 Marketplace local de ropa y accesorios de segunda mano, en español y para España. Esta versión incluye landing, catálogo, búsqueda, cuentas, publicación de anuncios con foto, favoritos y contacto por chat.
 

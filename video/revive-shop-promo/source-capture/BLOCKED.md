@@ -1,4 +1,4 @@
-# Capture Failed
+# 🚫 Capture Failed
 
 Capture failed: Website capture blocked: the loaded page matched an access-protection response (HTTP 403, title "127.0.0.1", 114 text chars). The site may reject automated or data-center traffic; retry from an allowed network or provide source assets directly.
 

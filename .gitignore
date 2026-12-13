@@ -1,0 +1,59 @@
+# Dependencies and local runtimes
+node_modules/
+vendor/
+.venv/
+venv/
+.agents/
+
+# Build output and test artifacts
+dist/
+build/
+coverage/
+.output/
+
+# Local caches and generated editor state
+.cache/
+.hf-npm-cache/
+.hyperframes/
+video/**/.hyperframes/
+__pycache__/
+*.py[cod]
+
+# Local environment variables and credentials
+.env
+.env.*
+!.env.example
+credentials.json
+*-credentials.json
+secrets.json
+service-account*.json
+*credential*
+*secret*
+*token*
+*api-key*
+*api_key*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# User data and local uploads
+uploads/
+data/
+*.sqlite
+*.sqlite3
+*.db
+
+# Logs, temporary files, and operating system metadata
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+*.tmp
+*.temp
+*.swp
+*.bak
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini
